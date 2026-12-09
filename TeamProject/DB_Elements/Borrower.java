@@ -107,7 +107,7 @@ public class Borrower extends Element implements Comparable<Borrower>
      */
     public String toString()
     {
-        return "이름: "+name + ", 학번" + borrowerID;
+        return "이름: "+name + ", 학번: " + borrowerID;
     }
 
     /**
