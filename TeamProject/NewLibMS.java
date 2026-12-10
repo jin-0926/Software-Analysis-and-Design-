@@ -4,9 +4,6 @@ import TeamProject.DataBase.*;
 import java.util.* ; 
 import java.time.* ; 
 import java.io.*;
-import java.util.StringTokenizer;
-import java.io.File;
-import java.io.UnsupportedEncodingException;
 
 /**
  * NewLibMS 클래스 : 책 대출, 신규 이용자 등록, 신규 책 등록 기능을 
@@ -227,6 +224,12 @@ public class NewLibMS
         }
     }
 
+    /**
+     * registerByFile - 지정한 폴더의 파일에 따라서 이용자나 책 객체를 생성한다.
+     *
+     * @param  y  메소드의 샘플 파라미터
+     * @return    x 와 y의 합
+     */
     public String registerByFile(String foderPath)
     {
         //1
@@ -253,7 +256,7 @@ public class NewLibMS
             int registerCount = 0;
             String line = "";
 
-            if(file.getName().equals("Book")){
+            if(file.getName().equals("Book.txt")){
                 while((line = reader.readLine()) != null){
                     StringTokenizer st = new StringTokenizer(line, ",");
                     Book book = new Book(st.nextToken(),
@@ -262,13 +265,14 @@ public class NewLibMS
 
                     Book result = bookDB.findElement(book.getID());
                     if(result != null){
+                        System.out.println("이미 등록이 완료된 데이터입니다.");
                         continue;
                     }
                     bookDB.saveElement(book);
                     registerCount++;
                 }
             }
-            else if(file.getName().equals("Borrower")){
+            else if(file.getName().equals("Borrower.txt")){
                 while((line = reader.readLine()) != null){
                     StringTokenizer st = new StringTokenizer(line, ",");
                     Borrower borrower = new Borrower(st.nextToken(),
@@ -276,6 +280,7 @@ public class NewLibMS
 
                     Borrower result = borrowerDB.findElement(borrower.getID());
                     if(result != null){
+                        System.out.println("이미 등록이 완료된 데이터입니다.");
                         continue;
                     }
                     borrowerDB.saveElement(borrower);
