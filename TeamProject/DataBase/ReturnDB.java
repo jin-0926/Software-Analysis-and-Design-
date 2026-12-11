@@ -21,8 +21,8 @@ public class ReturnDB
     }
 
     /**
-     * saveReturnObject() : 반납 객체를 이용자 학번별 목록에 추가하여 반납 DB에 
-     * 저장하는 메소드
+     * saveReturnObject() : 반납 객체를 이용자 학번별 목록에 추가하여 반납 DB에 저장하는 메소드
+     *
      *
      * @param  반납 객체 
      */
@@ -30,7 +30,6 @@ public class ReturnDB
     {
         // 학번 찾기 (returnElements의 key)
         String borrowerID = returnObject.getBorrowerID() ; 
-
         
         ArrayList<ReturnObject> al ; 
 
