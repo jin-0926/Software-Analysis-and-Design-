@@ -51,7 +51,6 @@ public class Loan
         return book ; 
     }
 
-
     /**
      * getLoanDate() - 대출일을 반환하는 메소드 
      *
@@ -71,5 +70,4 @@ public class Loan
     {
         return dueDate ; 
     }
-
 }

@@ -3,7 +3,7 @@ package TeamProject.DB_Elements;
 /**
  * Book 책의 정보를 담은 책 객체를 생성하는 클래스
  *
- * @author (2025320018 진시원, 2025320037 윤승환)
+ * @author (2025320018 진시원, 2025320037 윤승환,2025957072 강서윤)
  * @version (2026.12.08)
  */
 public class Book extends Element implements Comparable<Book>
@@ -11,7 +11,6 @@ public class Book extends Element implements Comparable<Book>
     private String title;
     private String author;
     private String bookID;
-
     private Loan loanData;
     /**
      * Book 클래스의 객체 생성자
@@ -164,5 +163,6 @@ public class Book extends Element implements Comparable<Book>
     {
         System.out.println(this) ; 
     }
-
 }
+
+

@@ -29,3 +29,5 @@ public abstract class Element
      */
     public abstract void removeLoan(Loan loan);
 }
+
+

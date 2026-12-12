@@ -10,7 +10,6 @@ import java.util.* ;
 public class LoanDB
 {
     private ArrayList<Loan> loanElements; 
-
     /**
      * LoanDB 클래스의 객체 생성자
      */
@@ -40,5 +39,5 @@ public class LoanDB
     {
         loanElements.remove(loan) ; 
     }
-
 }
+

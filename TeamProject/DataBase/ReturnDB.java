@@ -10,7 +10,6 @@ import java.util.* ;
 public class ReturnDB
 {
     public HashMap<String,ArrayList<ReturnObject>> returnElements ; 
-
     /**
      * ReturnDB 클래스의 객체 생성자
      */
@@ -30,9 +29,7 @@ public class ReturnDB
     {
         // 학번 찾기 (returnElements의 key)
         String borrowerID = returnObject.getBorrowerID() ; 
-        
         ArrayList<ReturnObject> al ; 
-
         if (returnElements.containsKey(borrowerID)==false){ // 이용자가 반납을 처음 하는 경우 --> ArrayList 생성 필요 
             al = new ArrayList<ReturnObject> () ; 
             al.add(returnObject) ;
@@ -41,7 +38,7 @@ public class ReturnDB
             al = returnElements.get(borrowerID) ;
             al.add(returnObject) ; 
         }
-        
         System.out.println("반납 객체를 반납DB에 저장했습니다") ; 
     }
 }
+

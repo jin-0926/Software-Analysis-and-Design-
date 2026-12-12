@@ -1,7 +1,6 @@
 package TeamProject.DataBase;
 import TeamProject.DB_Elements.*;
 import java.util.*;
-
 /**
  * LibDB 클래스 : 추상클래스 Element를 상속상속 받는 클래스(Borrower와 Book)의 객체를 
  *               보관하는 DB를 만드는 클래스
@@ -12,7 +11,6 @@ import java.util.*;
 public class LibDB<E extends Element>
 {
     private TreeSet<E> db;
-
     /**
      * LibDB 클래스의 객체 생성자
      */
@@ -65,3 +63,4 @@ public class LibDB<E extends Element>
         return db.iterator() ; 
     }
 }
+

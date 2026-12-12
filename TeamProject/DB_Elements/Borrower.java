@@ -11,7 +11,6 @@ public class Borrower extends Element implements Comparable<Borrower>
 {
     private String name;
     private String borrowerID;
-
     private LinkedList<Loan> loanData;
     /**
      * Borrower 클래스의 객체 생성자
@@ -122,3 +121,5 @@ public class Borrower extends Element implements Comparable<Borrower>
         return this.borrowerID.compareTo(borrower.getID());
     }
 }
+
+
